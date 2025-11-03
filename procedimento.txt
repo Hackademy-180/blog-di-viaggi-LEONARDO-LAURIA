@@ -1,0 +1,6 @@
+1. creata la prima pagina con un titolo del sito , titolo della pagina e titoli dei viaggi.
+2. messe le foto riguardanti i viaggi e create altre tre pagine e creati i collegamenti alle immagini.
+3. creati i vari titoli e messe le varie immagini delle destinazoni, con tanto di itinerari di tutti e tre i viaggi.
+4. messo a posto le immagini. 
+5. creati i background per le vaire sezioni della prima pagina : una per ogni viaggio con ognuno colori di titoli e background diversi. 
+6. creati anche i font per ogni sezione primaria collegandoli a ogni pagina a essi relativi. 
